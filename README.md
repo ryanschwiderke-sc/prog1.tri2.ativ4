@@ -5,4 +5,4 @@ O site será uma plataforma simples para facilitar pedidos de pizzas online. O c
 
 Após montar o pedido, o cliente informa seus dados, endereço e forma de pagamento. A pizzaria receberá o pedido pelo sistema e poderá acompanhar seu status, desde o preparo até a entrega.
 
-=====================================================
+
